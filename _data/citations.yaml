@@ -2918,3 +2918,18 @@
   plugin: sources.py
   file: sources.yaml
   image: https://static-content.springer.com/cover/journal/11523/10/4.jpg
+- id: doi:10.3389/fimmu.2026.1981520
+  title: Serum context shapes macrophage baseline state and LPS responsiveness in
+    human monocyte-derived macrophages
+  authors:
+  - Nicoleta Carmen Cosma
+  - Neriman Eren
+  - Livius Penter
+  - Julian Hellmann-Regen
+  publisher: Frontiers in Immunology
+  date: '2026-11-02'
+  link: https://doi.org/hc2nxk
+  image: images/publications/2026-FI-Cosma.jpg
+  description: human monocyte-derived macrophages
+  plugin: sources.py
+  file: sources.yaml

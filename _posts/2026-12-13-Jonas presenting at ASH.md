@@ -1,5 +1,5 @@
 ---
-title: Penter lab poster abstract at EHA 2026
+title: Penter lab poster abstract at ASH 2026
 author: Livius Penter
 tags:
   - AML 

@@ -1,1 +1,1 @@
-Sitemap: https://penterlab.github.io/penterlab-website2/sitemap.xml
+Sitemap: http://penterlab.org/sitemap.xml

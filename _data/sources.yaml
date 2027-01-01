@@ -2,6 +2,10 @@
   image: images/publications/2026-FI-Cosma.jpg
   description: human monocyte-derived macrophages
 
+- id: doi:10.3389/fimmu.2026.1933245
+  image: images/publications/2026-FI-Vissers.jpg
+  description: spatial proteomics of bone marrow of pediatric aplastic anemia
+
 - id: doi:10.1038/s41586-026-10777-0
   image: images/publications/2024-BIORXIV-Lareau.png
   description: lineage-tracing with lowly abundant mitochondrial DNA mutations - a commentary on important caveats 

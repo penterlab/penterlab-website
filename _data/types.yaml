@@ -2,7 +2,7 @@
 
 # team member roles
 
-principal-investigator:
+pi:
   icon: fa-solid fa-microscope
   description: Principal Investigator
 
@@ -17,6 +17,14 @@ phd:
 undergrad:
   icon: fa-solid fa-user-graduate
   description: Undergraduate Student
+
+mdstudent:
+  icon: fa-solid fa-user-doctor
+  description: Medical Student
+
+technician:
+  icon: fa-solid fa-vial 
+  description: Technician
 
 programmer:
   icon: fa-solid fa-code
